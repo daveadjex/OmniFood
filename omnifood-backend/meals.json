@@ -1,0 +1,1492 @@
+{
+  "meals": [
+    {
+      "name": "Black Bean and Corn Quesadillas",
+      "diet": "Vegetarian",
+      "calories": 420,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Spinach and Ricotta Stuffed Shells",
+      "diet": "Vegetarian",
+      "calories": 480,
+      "category": "Dinner"
+    },
+    {
+      "name": "Mushroom Risotto with Parmesan",
+      "diet": "Vegetarian",
+      "calories": 390,
+      "category": "Dinner"
+    },
+    {
+      "name": "Chickpea Curry with Basmati Rice",
+      "diet": "Vegetarian",
+      "calories": 450,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Eggplant Parmesan with Spaghetti",
+      "diet": "Vegetarian",
+      "calories": 520,
+      "category": "Dinner"
+    },
+    {
+      "name": "Lentil Shepherd’s Pie",
+      "diet": "Vegetarian",
+      "calories": 360,
+      "category": "Dinner"
+    },
+    {
+      "name": "Caprese Panini",
+      "diet": "Vegetarian",
+      "calories": 410,
+      "category": "Lunch"
+    },
+    {
+      "name": "Vegetable Stir-Fry with Tofu and Rice Noodles",
+      "diet": "Vegetarian",
+      "calories": 380,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Broccoli Cheddar Soup in a Bread Bowl",
+      "diet": "Vegetarian",
+      "calories": 580,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Falafel Wrap with Hummus and Tzatziki",
+      "diet": "Vegetarian",
+      "calories": 460,
+      "category": "Lunch"
+    },
+    {
+      "name": "Shakshuka (Poached Eggs in Spicy Tomato Sauce)",
+      "diet": "Vegetarian",
+      "calories": 320,
+      "category": "Breakfast / Brunch"
+    },
+    {
+      "name": "Sweet Potato and Black Bean Chili",
+      "diet": "Vegetarian",
+      "calories": 340,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Greek Salad with Feta and Olives",
+      "diet": "Vegetarian",
+      "calories": 290,
+      "category": "Lunch / Side Dish"
+    },
+    {
+      "name": "Butternut Squash Ravioli in Sage Butter",
+      "diet": "Vegetarian",
+      "calories": 430,
+      "category": "Dinner"
+    },
+    {
+      "name": "Quinoa Salad with Roasted Mediterranean Vegetables",
+      "diet": "Vegetarian",
+      "calories": 310,
+      "category": "Lunch"
+    },
+    {
+      "name": "Three-Cheese Lasagna with Zucchini Layers",
+      "diet": "Vegetarian",
+      "calories": 490,
+      "category": "Dinner"
+    },
+    {
+      "name": "Potato and Leek Soup",
+      "diet": "Vegetarian",
+      "calories": 250,
+      "category": "Lunch / Starter"
+    },
+    {
+      "name": "Avocado Toast with Poached Eggs",
+      "diet": "Vegetarian",
+      "calories": 350,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Vegetable Korma with Garlic Naan",
+      "diet": "Vegetarian",
+      "calories": 540,
+      "category": "Dinner"
+    },
+    {
+      "name": "Black Bean Burger with Sweet Potato Fries",
+      "diet": "Vegetarian",
+      "calories": 510,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Tofu Scramble with Spinach and Tomatoes",
+      "diet": "Vegan",
+      "calories": 240,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Chickpea Coconut Curry with Jasmine Rice",
+      "diet": "Vegan",
+      "calories": 480,
+      "category": "Dinner"
+    },
+    {
+      "name": "Lentil Bolognese over Spaghetti",
+      "diet": "Vegan",
+      "calories": 410,
+      "category": "Dinner"
+    },
+    {
+      "name": "Sweet Potato and Peanut Stew",
+      "diet": "Vegan",
+      "calories": 380,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Vegan Buddha Bowl with Tahini",
+      "diet": "Vegan",
+      "calories": 450,
+      "category": "Lunch"
+    },
+    {
+      "name": "Jackfruit \"Pulled Pork\" Sliders",
+      "diet": "Vegan",
+      "calories": 320,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Tempeh Stir-Fry with Broccoli and Cashews",
+      "diet": "Vegan",
+      "calories": 420,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Black Bean and Avocado Burrito Bowls",
+      "diet": "Vegan",
+      "calories": 460,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Mushroom Stroganoff with Cashew Cream",
+      "diet": "Vegan",
+      "calories": 390,
+      "category": "Dinner"
+    },
+    {
+      "name": "Falafel Platter with Tahini and Pita",
+      "diet": "Vegan",
+      "calories": 510,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Roasted Cauliflower Steaks with Chimichurri",
+      "diet": "Vegan",
+      "calories": 280,
+      "category": "Dinner / Side Dish"
+    },
+    {
+      "name": "Spicy Peanut Noodles with Edamame",
+      "diet": "Vegan",
+      "calories": 440,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Vegan Chili with Walnut \"Meat\"",
+      "diet": "Vegan",
+      "calories": 350,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Chia Seed Pudding with Berries",
+      "diet": "Vegan",
+      "calories": 210,
+      "category": "Breakfast / Snack"
+    },
+    {
+      "name": "Gazpacho (Chilled Tomato Vegetable Soup)",
+      "diet": "Vegan",
+      "calories": 150,
+      "category": "Lunch / Starter"
+    },
+    {
+      "name": "Quinoa Stuffed Bell Peppers",
+      "diet": "Vegan",
+      "calories": 320,
+      "category": "Dinner"
+    },
+    {
+      "name": "Crispy Tofu Rice Paper Rolls with Peanut Dip",
+      "diet": "Vegan",
+      "calories": 290,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "Southwestern Corn and Black Bean Salad",
+      "diet": "Vegan",
+      "calories": 260,
+      "category": "Lunch / Side Dish"
+    },
+    {
+      "name": "Red Lentil Dahl with Flatbread",
+      "diet": "Vegan",
+      "calories": 430,
+      "category": "Dinner"
+    },
+    {
+      "name": "Acai Bowl with Granola and Hemp Seeds",
+      "diet": "Vegan",
+      "calories": 380,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Grilled Salmon with Asparagus and Quinoa",
+      "diet": "Pescatarian",
+      "calories": 520,
+      "category": "Dinner"
+    },
+    {
+      "name": "Shrimp Tacos with Cabbage Slaw and Lime",
+      "diet": "Pescatarian",
+      "calories": 380,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Seafood Paella with Mussels and Calamari",
+      "diet": "Pescatarian",
+      "calories": 590,
+      "category": "Dinner"
+    },
+    {
+      "name": "Tuna Salad Wrap with Celery and Mayo",
+      "diet": "Pescatarian",
+      "calories": 340,
+      "category": "Lunch"
+    },
+    {
+      "name": "Pan-Seared Cod with Lemon-Herb Butter",
+      "diet": "Pescatarian",
+      "calories": 290,
+      "category": "Dinner"
+    },
+    {
+      "name": "Fish and Chips with Tartar Sauce",
+      "diet": "Pescatarian",
+      "calories": 680,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Crab Cakes with Side Garden Salad",
+      "diet": "Pescatarian",
+      "calories": 410,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Lobster Roll with Potato Chips",
+      "diet": "Pescatarian",
+      "calories": 550,
+      "category": "Lunch"
+    },
+    {
+      "name": "Baked Trout with Garlic and Rosemary",
+      "diet": "Pescatarian",
+      "calories": 320,
+      "category": "Dinner"
+    },
+    {
+      "name": "Poke Bowl with Raw Tuna, Edamame, and Rice",
+      "diet": "Pescatarian",
+      "calories": 460,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Shrimp Scampi over Linguine",
+      "diet": "Pescatarian",
+      "calories": 510,
+      "category": "Dinner"
+    },
+    {
+      "name": "Clam Chowder (New England Style)",
+      "diet": "Pescatarian",
+      "calories": 380,
+      "category": "Lunch / Starter"
+    },
+    {
+      "name": "Grilled Swordfish Skewers with Bell Peppers",
+      "diet": "Pescatarian",
+      "calories": 340,
+      "category": "Dinner"
+    },
+    {
+      "name": "Sardines on Sourdough Toast with Tomatoes",
+      "diet": "Pescatarian",
+      "calories": 310,
+      "category": "Breakfast / Lunch"
+    },
+    {
+      "name": "Blackened Tilapia with Mango Salsa",
+      "diet": "Pescatarian",
+      "calories": 280,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Mediterranean Baked Sea Bass",
+      "diet": "Pescatarian",
+      "calories": 360,
+      "category": "Dinner"
+    },
+    {
+      "name": "Salmon Burgers with Avocado Crema",
+      "diet": "Pescatarian",
+      "calories": 440,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Seafood Risotto (Shrimp and Scallops)",
+      "diet": "Pescatarian",
+      "calories": 480,
+      "category": "Dinner"
+    },
+    {
+      "name": "Mussels in White Wine Garlic Broth",
+      "diet": "Pescatarian",
+      "calories": 310,
+      "category": "Dinner / Starter"
+    },
+    {
+      "name": "Tuna Nicoise Salad",
+      "diet": "Pescatarian",
+      "calories": 390,
+      "category": "Lunch"
+    },
+    {
+      "name": "Grilled Chicken Breast with Roasted Sweet Potatoes",
+      "diet": "Gluten-free",
+      "calories": 410,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Beef Stir-Fry with Rice Noodles and Tamari",
+      "diet": "Gluten-free",
+      "calories": 460,
+      "category": "Dinner"
+    },
+    {
+      "name": "Corn Tortilla Tacos (Chicken or Beef)",
+      "diet": "Gluten-free",
+      "calories": 380,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Quinoa Bowl with Grilled Vegetables",
+      "diet": "Gluten-free",
+      "calories": 330,
+      "category": "Lunch"
+    },
+    {
+      "name": "Baked Salmon with Brown Rice",
+      "diet": "Gluten-free",
+      "calories": 490,
+      "category": "Dinner"
+    },
+    {
+      "name": "Gluten-Free Pasta with Marinara and Meatballs",
+      "diet": "Gluten-free",
+      "calories": 480,
+      "category": "Dinner"
+    },
+    {
+      "name": "Chili Con Carne with Corn Chips",
+      "diet": "Gluten-free",
+      "calories": 510,
+      "category": "Dinner"
+    },
+    {
+      "name": "Steak with Mashed Potatoes and Green Beans",
+      "diet": "Gluten-free",
+      "calories": 580,
+      "category": "Dinner"
+    },
+    {
+      "name": "Omelet with Ham, Cheese, and Spinach",
+      "diet": "Gluten-free",
+      "calories": 320,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Lettuce-Wrapped Beef Burgers",
+      "diet": "Gluten-free",
+      "calories": 310,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Turkey and Wild Rice Soup",
+      "diet": "Gluten-free",
+      "calories": 240,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Chicken Fajita Bowl with Avocado",
+      "diet": "Gluten-free",
+      "calories": 430,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Roasted Pork Tenderloin with Apples",
+      "diet": "Gluten-free",
+      "calories": 370,
+      "category": "Dinner"
+    },
+    {
+      "name": "Egg Salad Celery Boats",
+      "diet": "Gluten-free",
+      "calories": 210,
+      "category": "Snack / Lunch"
+    },
+    {
+      "name": "Shrimp and Cheesy Grits",
+      "diet": "Gluten-free",
+      "calories": 460,
+      "category": "Breakfast / Dinner"
+    },
+    {
+      "name": "Cauliflower Crust Pizza",
+      "diet": "Gluten-free",
+      "calories": 390,
+      "category": "Dinner"
+    },
+    {
+      "name": "Greek Lemon Chicken Soup (Avgolemono)",
+      "diet": "Gluten-free",
+      "calories": 280,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Shepherd’s Pie with Mashed Potato Topping",
+      "diet": "Gluten-free",
+      "calories": 440,
+      "category": "Dinner"
+    },
+    {
+      "name": "Thai Green Curry with Chicken and Rice",
+      "diet": "Gluten-free",
+      "calories": 520,
+      "category": "Dinner"
+    },
+    {
+      "name": "Loaded Baked Potato with Bacon and Chives",
+      "diet": "Gluten-free",
+      "calories": 420,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Spaghetti Bolognese with Lean Beef",
+      "diet": "Lactose-free",
+      "calories": 440,
+      "category": "Dinner"
+    },
+    {
+      "name": "Grilled Chicken with Avocado Salad",
+      "diet": "Lactose-free",
+      "calories": 380,
+      "category": "Lunch"
+    },
+    {
+      "name": "Coconut Milk Chicken Curry",
+      "diet": "Lactose-free",
+      "calories": 490,
+      "category": "Dinner"
+    },
+    {
+      "name": "Beef and Broccoli Stir-Fry over Rice",
+      "diet": "Lactose-free",
+      "calories": 430,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Turkey Burgers with Sweet Potato Fries",
+      "diet": "Lactose-free",
+      "calories": 460,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Baked Cod with Olive Oil and Capers",
+      "diet": "Lactose-free",
+      "calories": 260,
+      "category": "Dinner"
+    },
+    {
+      "name": "Pork Chops with Applesauce and Green Beans",
+      "diet": "Lactose-free",
+      "calories": 390,
+      "category": "Dinner"
+    },
+    {
+      "name": "Scrambled Eggs Cooked in Olive Oil",
+      "diet": "Lactose-free",
+      "calories": 210,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Lentil Soup with Crusty French Bread",
+      "diet": "Lactose-free",
+      "calories": 340,
+      "category": "Lunch"
+    },
+    {
+      "name": "Shrimp Fajitas with Corn Tortillas",
+      "diet": "Lactose-free",
+      "calories": 350,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Tuna Salad Lettuce Wraps",
+      "diet": "Lactose-free",
+      "calories": 240,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "Roasted Turkey Breast with Cranberry Sauce",
+      "diet": "Lactose-free",
+      "calories": 320,
+      "category": "Dinner"
+    },
+    {
+      "name": "Ham and Vegetable Frittata (No Milk)",
+      "diet": "Lactose-free",
+      "calories": 260,
+      "category": "Breakfast / Brunch"
+    },
+    {
+      "name": "Beef Stew with Carrots and Potatoes",
+      "diet": "Lactose-free",
+      "calories": 410,
+      "category": "Dinner"
+    },
+    {
+      "name": "Grilled Steak with Chimichurri Sauce",
+      "diet": "Lactose-free",
+      "calories": 480,
+      "category": "Dinner"
+    },
+    {
+      "name": "Chicken Noodle Soup (Clear Broth)",
+      "diet": "Lactose-free",
+      "calories": 220,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Almond Milk Chia Pudding",
+      "diet": "Lactose-free",
+      "calories": 180,
+      "category": "Breakfast / Snack"
+    },
+    {
+      "name": "BBQ Pulled Pork with Oil-Based Coleslaw",
+      "diet": "Lactose-free",
+      "calories": 510,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Pan-Seared Duck Breast with Orange Glaze",
+      "diet": "Lactose-free",
+      "calories": 460,
+      "category": "Dinner"
+    },
+    {
+      "name": "Smoked Salmon and Cucumber Bites",
+      "diet": "Lactose-free",
+      "calories": 140,
+      "category": "Snack / Starter"
+    },
+    {
+      "name": "Bacon and Cheddar Omelet in Butter",
+      "diet": "Keto",
+      "calories": 410,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Ribeye Steak with Garlic Herb Butter",
+      "diet": "Keto",
+      "calories": 690,
+      "category": "Dinner"
+    },
+    {
+      "name": "Zucchini Noodles (Zoodles) with Alfredo Sauce",
+      "diet": "Keto",
+      "calories": 320,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Baked Chicken Thighs with Crispy Skin",
+      "diet": "Keto",
+      "calories": 440,
+      "category": "Dinner"
+    },
+    {
+      "name": "Salmon Fillet with Spinach Cream Sauce",
+      "diet": "Keto",
+      "calories": 530,
+      "category": "Dinner"
+    },
+    {
+      "name": "Avocado Stuffed with Tuna Salad",
+      "diet": "Keto",
+      "calories": 380,
+      "category": "Lunch"
+    },
+    {
+      "name": "Cobb Salad with Blue Cheese Dressing",
+      "diet": "Keto",
+      "calories": 510,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Egg Rolls in a Bowl (Crack Slaw)",
+      "diet": "Keto",
+      "calories": 390,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Bacon-Wrapped Asparagus Spears",
+      "diet": "Keto",
+      "calories": 220,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Beef Burgers Wrapped in Lettuce with Mayo",
+      "diet": "Keto",
+      "calories": 460,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Cauliflower Mash with Heavy Cream and Butter",
+      "diet": "Keto",
+      "calories": 240,
+      "category": "Dinner Side Dish"
+    },
+    {
+      "name": "Pork Chops with Mushroom Cream Sauce",
+      "diet": "Keto",
+      "calories": 490,
+      "category": "Dinner"
+    },
+    {
+      "name": "Chicken Wings (Buffalo Style, Unbreaded)",
+      "diet": "Keto",
+      "calories": 430,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "Shrimp Cooked in Garlic Butter Sauce",
+      "diet": "Keto",
+      "calories": 310,
+      "category": "Dinner / Starter"
+    },
+    {
+      "name": "Pepperoni and Mozzarella Cheese Bites",
+      "diet": "Keto",
+      "calories": 260,
+      "category": "Snack"
+    },
+    {
+      "name": "Crustless Quiche with Bacon and Spinach",
+      "diet": "Keto",
+      "calories": 380,
+      "category": "Breakfast / Brunch"
+    },
+    {
+      "name": "Sausage and Cabbage Skillet",
+      "diet": "Keto",
+      "calories": 450,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Bulletproof Coffee (with Butter and MCT Oil)",
+      "diet": "Keto",
+      "calories": 230,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Grilled Chicken Caesar Salad (No Croutons)",
+      "diet": "Keto",
+      "calories": 410,
+      "category": "Lunch"
+    },
+    {
+      "name": "Macadamia Nut and Avocado Snack Plate",
+      "diet": "Keto",
+      "calories": 340,
+      "category": "Snack"
+    },
+    {
+      "name": "Grilled Steak with Sweet Potato Fries",
+      "diet": "Paleo",
+      "calories": 540,
+      "category": "Dinner"
+    },
+    {
+      "name": "Roasted Chicken with Broccoli and Carrots",
+      "diet": "Paleo",
+      "calories": 420,
+      "category": "Dinner"
+    },
+    {
+      "name": "Pan-Seared Salmon with Asparagus",
+      "diet": "Paleo",
+      "calories": 410,
+      "category": "Dinner"
+    },
+    {
+      "name": "Beef Stir-Fry with Coconut Aminos",
+      "diet": "Paleo",
+      "calories": 430,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Turkey Meatballs over Spaghetti Squash",
+      "diet": "Paleo",
+      "calories": 360,
+      "category": "Dinner"
+    },
+    {
+      "name": "Bacon and Eggs with Avocado Slices",
+      "diet": "Paleo",
+      "calories": 390,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Pork Tenderloin with Roasted Butternut Squash",
+      "diet": "Paleo",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "Chicken Thighs with Cauliflower Rice",
+      "diet": "Paleo",
+      "calories": 390,
+      "category": "Dinner"
+    },
+    {
+      "name": "Shrimp Skewers with Zucchini and Onions",
+      "diet": "Paleo",
+      "calories": 280,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Venison Burgers Wrapped in Lettuce",
+      "diet": "Paleo",
+      "calories": 340,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Shepherd's Pie with Mashed Sweet Potato Topping",
+      "diet": "Paleo",
+      "calories": 460,
+      "category": "Dinner"
+    },
+    {
+      "name": "Baked Trout with Lemon and Dill",
+      "diet": "Paleo",
+      "calories": 290,
+      "category": "Dinner"
+    },
+    {
+      "name": "Chicken Salad with Avocado-Oil Mayo",
+      "diet": "Paleo",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "Beef Jerky and Mixed Berries Snack Box",
+      "diet": "Paleo",
+      "calories": 210,
+      "category": "Snack"
+    },
+    {
+      "name": "Roasted Duck Breast with Cherry Reduction",
+      "diet": "Paleo",
+      "calories": 490,
+      "category": "Dinner"
+    },
+    {
+      "name": "No-Bean Beef and Vegetable Chili",
+      "diet": "Paleo",
+      "calories": 380,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Egg Frittata with Spinach and Mushrooms",
+      "diet": "Paleo",
+      "calories": 240,
+      "category": "Breakfast / Brunch"
+    },
+    {
+      "name": "Grilled Lamb Chops with Mint Chimichurri",
+      "diet": "Paleo",
+      "calories": 510,
+      "category": "Dinner"
+    },
+    {
+      "name": "Cod Fillets Poached in Coconut Milk Broth",
+      "diet": "Paleo",
+      "calories": 320,
+      "category": "Dinner"
+    },
+    {
+      "name": "Almond Flour Banana Pancakes",
+      "diet": "Paleo",
+      "calories": 290,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Grilled Chicken Breast with White Rice and Zucchini",
+      "diet": "Low FODMAP",
+      "calories": 380,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Baked Salmon with Carrots and Red Bell Peppers",
+      "diet": "Low FODMAP",
+      "calories": 410,
+      "category": "Dinner"
+    },
+    {
+      "name": "Scrambled Eggs with Spinach and Sourdough Toast",
+      "diet": "Low FODMAP",
+      "calories": 290,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Beef Stir-Fry with Ginger, Soy Sauce, and Bok Choy",
+      "diet": "Low FODMAP",
+      "calories": 420,
+      "category": "Dinner"
+    },
+    {
+      "name": "Quinoa Bowl with Firm Tofu and Cucumbers",
+      "diet": "Low FODMAP",
+      "calories": 310,
+      "category": "Lunch"
+    },
+    {
+      "name": "Pork Chops with Plain Mashed Potatoes",
+      "diet": "Low FODMAP",
+      "calories": 440,
+      "category": "Dinner"
+    },
+    {
+      "name": "Turkey Burgers on a Gluten-Free Bun (No Onion/Garlic)",
+      "diet": "Low FODMAP",
+      "calories": 390,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Shrimp Cooked in Olive Oil with Chives and Lemon",
+      "diet": "Low FODMAP",
+      "calories": 280,
+      "category": "Dinner"
+    },
+    {
+      "name": "Water-Based Oatmeal with Unripe Banana",
+      "diet": "Low FODMAP",
+      "calories": 210,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Canned Tuna Mayo Lettuce Wraps",
+      "diet": "Low FODMAP",
+      "calories": 230,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "Baked Cod with Olive Oil and Black Olives",
+      "diet": "Low FODMAP",
+      "calories": 270,
+      "category": "Dinner"
+    },
+    {
+      "name": "Rice Noodles in Clear Chicken Broth with Bean Sprouts",
+      "diet": "Low FODMAP",
+      "calories": 260,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Beef Steak with Roasted Sweet Potato Slices (Limited Portion)",
+      "diet": "Low FODMAP",
+      "calories": 480,
+      "category": "Dinner"
+    },
+    {
+      "name": "Frittata with Red Bell Peppers and Feta Cheese",
+      "diet": "Low FODMAP",
+      "calories": 270,
+      "category": "Breakfast / Brunch"
+    },
+    {
+      "name": "Grilled Trout with Side Kale Salad",
+      "diet": "Low FODMAP",
+      "calories": 310,
+      "category": "Dinner"
+    },
+    {
+      "name": "Chicken Salad with Grapes and Walnuts",
+      "diet": "Low FODMAP",
+      "calories": 340,
+      "category": "Lunch"
+    },
+    {
+      "name": "Lamb Skewers with Rosemary and Olive Oil",
+      "diet": "Low FODMAP",
+      "calories": 430,
+      "category": "Dinner"
+    },
+    {
+      "name": "Rice Porridge with Maple Syrup",
+      "diet": "Low FODMAP",
+      "calories": 220,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Poached Eggs with Smoked Salmon",
+      "diet": "Low FODMAP",
+      "calories": 260,
+      "category": "Breakfast / Brunch"
+    },
+    {
+      "name": "Garlic-Free BLT on Sourdough Bread",
+      "diet": "Low FODMAP",
+      "calories": 380,
+      "category": "Lunch"
+    },
+    {
+      "name": "Baked Chicken Nuggets with Sweet Potato Wedges",
+      "diet": "Kid-friendly",
+      "calories": 360,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Macaroni and Cheese with Broccoli Florets",
+      "diet": "Kid-friendly",
+      "calories": 420,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Mini Pita Bread Cheese Pizzas",
+      "diet": "Kid-friendly",
+      "calories": 290,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "Fish Sticks with Tater Tots",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Spaghetti and Meatballs in Mild Tomato Sauce",
+      "diet": "Kid-friendly",
+      "calories": 440,
+      "category": "Dinner"
+    },
+    {
+      "name": "Grilled Cheese Sandwich with Tomato Soup",
+      "diet": "Kid-friendly",
+      "calories": 410,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Chicken Tenders with Honey Mustard Dipping Sauce",
+      "diet": "Kid-friendly",
+      "calories": 370,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Cheese Quesadilla with Guacamole",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "Pancakes with Maple Syrup and Fresh Berries",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Breakfast"
+    },
+    {
+      "name": "Hot Dogs with Baked Beans and Corn on the Cob",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Sloppy Joes with Sweet Potato Fries",
+      "diet": "Kid-friendly",
+      "calories": 430,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Cheeseburger Sliders with Pickles and Ketchup",
+      "diet": "Kid-friendly",
+      "calories": 400,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "\"Dinosaur\" Chicken Nuggets with Carrot Sticks",
+      "diet": "Kid-friendly",
+      "calories": 360,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Grilled Cheese and Ham Sandwich with Tomato Soup",
+      "diet": "Kid-friendly",
+      "calories": 420,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Cheese and Pepperoni Pizza Rolls",
+      "diet": "Kid-friendly",
+      "calories": 310,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "Chocolate Chip Pancakes with Whipped Cream",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Breakfast"
+    }, 
+    {
+      "name": "Baked Ziti with Mozzarella and Marinara Sauce",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dinner"
+    },
+    {
+      "name": "Taco Salad with Ground Beef, Cheese, and Tortilla Chips",
+      "diet": "Kid-friendly",
+      "calories": 430,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "Chicken Alfredo Pasta with Broccoli",
+      "diet": "Kid-friendly",
+      "calories": 480,
+      "category": "Dinner"
+    },
+    {
+      "name": "Corn Dog Muffins with Ketchup",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Rainbow\" Fruit Salad with Yogurt Dip",
+      "diet": "Kid-friendly",
+      "calories": 200,
+      "category": "Snack / Dessert"
+    }, 
+    {
+      "name": "Cheese and Cracker Snack Plate with Grapes",
+      "diet": "Kid-friendly",
+      "calories": 250,
+      "category": "Snack"
+    },
+    {
+      "name": "Mini Cornbread Muffins with Honey Butter",
+      "diet": "Kid-friendly",
+      "calories": 300,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Peanut Butter and Jelly Sandwich on White Bread",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "\"Monster\" Veggie Wrap with Ranch Dressing",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Silly\" Spaghetti with Meat Sauce and Parmesan Cheese",
+      "diet": "Kid-friendly",
+      "calories": 470,
+      "category": "Dinner"
+    },
+    {
+      "name": "Grilled Chicken Drumsticks with BBQ Sauce",
+      "diet": "Kid-friendly",
+      "calories": 400,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Funfetti\" Cupcakes with Sprinkles",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dessert"
+    }, 
+    {
+      "name": "Chocolate Pudding with Whipped Cream",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Dessert"
+    },
+    {
+      "name": "\"Dinosaur\" Chicken Nuggets with Carrot Sticks",
+      "diet": "Kid-friendly",
+      "calories": 360,
+      "category": "Lunch / Dinner"
+    },
+    {
+      "name": "\"Silly\" Spaghetti with Meat Sauce and Parmesan Cheese",
+      "diet": "Kid-friendly",
+      "calories": 470,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Funfetti\" Cupcakes with Sprinkles",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dessert"
+    }, 
+    {
+      "name": "\"Rainbow\" Fruit Salad with Yogurt Dip",
+      "diet": "Kid-friendly",
+      "calories": 200,
+      "category": "Snack / Dessert"
+    }, 
+    {
+      "name": "Cheese and Cracker Snack Plate with Grapes",
+      "diet": "Kid-friendly",
+      "calories": 250,
+      "category": "Snack"
+    },
+    {
+      "name": "Mini Cornbread Muffins with Honey Butter",
+      "diet": "Kid-friendly",
+      "calories": 300,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Peanut Butter and Jelly Sandwich on White Bread",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "\"Monster\" Veggie Wrap with Ranch Dressing",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Funfetti\" Cupcakes with Sprinkles",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dessert"
+    }, 
+    {
+      "name": "\"Rainbow\" Fruit Salad with Yogurt Dip",
+      "diet": "Kid-friendly",
+      "calories": 200,
+      "category": "Snack / Dessert"
+    }, 
+    {
+      "name": "Cheese and Cracker Snack Plate with Grapes",
+      "diet": "Kid-friendly",
+      "calories": 250,
+      "category": "Snack"
+    },
+    {
+      "name": "Mini Cornbread Muffins with Honey Butter",
+      "diet": "Kid-friendly",
+      "calories": 300,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Peanut Butter and Jelly Sandwich on White Bread",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "\"Monster\" Veggie Wrap with Ranch Dressing",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Silly\" Spaghetti with Meat Sauce and Parmesan Cheese",
+      "diet": "Kid-friendly",
+      "calories": 470,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Funfetti\" Cupcakes with Sprinkles",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dessert"
+    }, 
+    {
+      "name": "\"Rainbow\" Fruit Salad with Yogurt Dip",
+      "diet": "Kid-friendly",
+      "calories": 200,
+      "category": "Snack / Dessert"
+    }, 
+    {
+      "name": "Cheese and Cracker Snack Plate with Grapes",
+      "diet": "Kid-friendly",
+      "calories": 250,
+      "category": "Snack"
+    },
+    {
+      "name": "Mini Cornbread Muffins with Honey Butter",
+      "diet": "Kid-friendly",
+      "calories": 300,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Peanut Butter and Jelly Sandwich on White Bread",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "\"Monster\" Veggie Wrap with Ranch Dressing",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Silly\" Spaghetti with Meat Sauce and Parmesan Cheese",
+      "diet": "Kid-friendly",
+      "calories": 470,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Funfetti\" Cupcakes with Sprinkles",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dessert"
+    }, 
+    {
+      "name": "\"Rainbow\" Fruit Salad with Yogurt Dip",
+      "diet": "Kid-friendly",
+      "calories": 200,
+      "category": "Snack / Dessert"
+    }, 
+    {
+      "name": "Cheese and Cracker Snack Plate with Grapes",
+      "diet": "Kid-friendly",
+      "calories": 250,
+      "category": "Snack"
+    },
+    {
+      "name": "Mini Cornbread Muffins with Honey Butter",
+      "diet": "Kid-friendly",
+      "calories": 300,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Peanut Butter and Jelly Sandwich on White Bread",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "\"Monster\" Veggie Wrap with Ranch Dressing",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Silly\" Spaghetti with Meat Sauce and Parmesan Cheese",
+      "diet": "Kid-friendly",
+      "calories": 470,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Funfetti\" Cupcakes with Sprinkles",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dessert"
+    }, 
+    {
+      "name": "\"Rainbow\" Fruit Salad with Yogurt Dip",
+      "diet": "Kid-friendly",
+      "calories": 200,
+      "category": "Snack / Dessert"
+    }, 
+    {
+      "name": "Cheese and Cracker Snack Plate with Grapes",
+      "diet": "Kid-friendly",
+      "calories": 250,
+      "category": "Snack"
+    },
+    {
+      "name": "Mini Cornbread Muffins with Honey Butter",
+      "diet": "Kid-friendly",
+      "calories": 300,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Peanut Butter and Jelly Sandwich on White Bread",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "\"Monster\" Veggie Wrap with Ranch Dressing",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Silly\" Spaghetti with Meat Sauce and Parmesan Cheese",
+      "diet": "Kid-friendly",
+      "calories": 470,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Funfetti\" Cupcakes with Sprinkles",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dessert"
+    }, 
+    {
+      "name": "\"Rainbow\" Fruit Salad with Yogurt Dip",
+      "diet": "Kid-friendly",
+      "calories": 200,
+      "category": "Snack / Dessert"
+    }, 
+    {
+      "name": "Cheese and Cracker Snack Plate with Grapes",
+      "diet": "Kid-friendly",
+      "calories": 250,
+      "category": "Snack"
+    },
+    {
+      "name": "Mini Cornbread Muffins with Honey Butter",
+      "diet": "Kid-friendly",
+      "calories": 300,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Peanut Butter and Jelly Sandwich on White Bread",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "\"Monster\" Veggie Wrap with Ranch Dressing",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Silly\" Spaghetti with Meat Sauce and Parmesan Cheese",
+      "diet": "Kid-friendly",
+      "calories": 470,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Funfetti\" Cupcakes with Sprinkles",
+      "diet": "Kid-friendly",
+      "calories": 450,
+      "category": "Dessert"
+    }, 
+    {
+      "name": "\"Rainbow\" Fruit Salad with Yogurt Dip",
+      "diet": "Kid-friendly",
+      "calories": 200,
+      "category": "Snack / Dessert"
+    }, 
+    {
+      "name": "Cheese and Cracker Snack Plate with Grapes",
+      "diet": "Kid-friendly",
+      "calories": 250,
+      "category": "Snack"
+    },
+    {
+      "name": "Mini Cornbread Muffins with Honey Butter",
+      "diet": "Kid-friendly",
+      "calories": 300,
+      "category": "Snack / Side Dish"
+    },
+    {
+      "name": "Peanut Butter and Jelly Sandwich on White Bread",
+      "diet": "Kid-friendly",
+      "calories": 350,
+      "category": "Lunch"
+    },
+    {
+      "name": "\"Monster\" Veggie Wrap with Ranch Dressing",
+      "diet": "Kid-friendly",
+      "calories": 320,
+      "category": "Lunch / Snack"
+    },
+    {
+      "name": "\"Silly\" Spaghetti with Meat Sauce and Parmesan Cheese",
+      "diet": "Kid-friendly",
+      "calories": 470,
+      "category": "Dinner"
+    },
+    {
+      "name": "\"Cheesy\" Broccoli and Rice Casserole",
+      "diet": "Kid-friendly",
+      "calories": 380,
+      "category": "Dinner"
+    }
+  ]
+}
